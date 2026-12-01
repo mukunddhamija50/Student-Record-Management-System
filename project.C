@@ -11,7 +11,9 @@ typedef struct {
     float gpa;
 } Student;
 
-// Helper to clear leftover newline characters from input buffer
+
+
+
 void clearInputBuffer() {
     int c;
     while ((c = getchar()) != '\n' && c != EOF);
